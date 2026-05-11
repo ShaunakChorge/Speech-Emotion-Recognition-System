@@ -1,0 +1,12 @@
+# Ignore Large Datasets and Zips
+Speech Model.zip
+emotion.csv
+Datasets/
+
+# Ignore large model weights
+*.weights.h5
+*.h5
+*.keras
+
+# IDE
+.idea/
